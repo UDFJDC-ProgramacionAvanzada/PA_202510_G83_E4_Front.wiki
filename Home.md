@@ -2,7 +2,7 @@
 
 En esta wiki se deberán referenciar las evidencias del trabajo semanal del equipo. Use esta página como el índice a otras páginas donde detalle los entregables y cree enlaces con la información solicitada en las actividades de esa semana.
 
-## [Semana 1](semana1)
+## [Semana 1](Semana1)
 
 ## [Semana 2](semana2)
 
