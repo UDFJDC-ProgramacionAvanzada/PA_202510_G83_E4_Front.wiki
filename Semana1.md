@@ -18,11 +18,11 @@ https://udistritaleduco-my.sharepoint.com/:b:/g/personal/dfrobayod_udistrital_ed
 ***
 
 ## INTEGRANTES**
-| Apellido        | Nombre          | Correo                         | Udistrital     | Usuario GitHub  |
-|-----------------|-----------------|--------------------------------|----------------|-----------------|
-| Torres Gil      | Didier Stiveen  | dstorresg@udistrital.edu.co    | DIDIEV         | DIDIEV          |
-| Valencia Vargas | Julian Esteban  | jevalenciav@udistrital.edu.co  | julianval20    | julianval20     |
-| Robayo Devia    | Dominic Felipe  | dfrobayod@udistrital.edu.co    | DominicRobayod | DominicRobayod  |
+| Apellido        | Nombre          | Correo Universidad distrital   | Usuario GitHub  |
+|-----------------|-----------------|--------------------------------|-----------------|
+| Torres Gil      | Didier Stiveen  | dstorresg@udistrital.edu.co    | DIDIEV          |
+| Valencia Vargas | Julian Esteban  | jevalenciav@udistrital.edu.co  | julianval20     |
+| Robayo Devia    | Dominic Felipe  | dfrobayod@udistrital.edu.co    | DominicRobayod  |
 
 ## LIDER: 
 
