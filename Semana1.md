@@ -1,7 +1,7 @@
-**# VIDEO PROPUESTA CONSOLIDADA**
+# VIDEO PROPUESTA CONSOLIDADA
 https://youtu.be/dTKs3tlL4xY
 
-**# LINKS DE LA PRESENTACION DE CADA PROPUESTA INDIVIDUAL:**
+# LINKS DE LA PRESENTACION DE CADA PROPUESTA INDIVIDUAL:
 
  JULIAN VALENCIA 20241020048:
 
@@ -11,20 +11,23 @@ DOMINIC ROBAYO 20241020072:
 
 https://udistritaleduco-my.sharepoint.com/:b:/g/personal/dfrobayod_udistrital_edu_co/EXCh_AqbWVZHkx9ech6LNzsBScU_sCaO43PwbVrKQVVurg?e=rv4C0w
 
-**# LANZAMIENTO DEL PROYECTO:**
-**## INTEGRANTES**
+# LANZAMIENTO DEL PROYECTO:
+
+***
+
+## INTEGRANTES**
 | Apellido        | Nombre          | Correo                         | Udistrital     | Usuario GitHub  |
 |-----------------|-----------------|--------------------------------|----------------|-----------------|
 | Torres Gil      | Didier Stiveen  | dstorresg@udistrital.edu.co    | DIDIEV         | DIDIEV          |
 | Valencia Vargas | Julian Esteban  | jevalenciav@udistrital.edu.co  | julianval20    | julianval20     |
 | Robayo Devia    | Dominic Felipe  | dfrobayod@udistrital.edu.co    | DominicRobayod | DominicRobayod  |
 
-**## LIDER: **
+## LIDER: 
 
 JULIAN ESTEBAN VALENCIA VARGAS 
 
 
-**## NOMBRE DE LA APLICACIÓN:**
+## NOMBRE DE LA APLICACIÓN:
 
 Kapchy Market
 
@@ -32,7 +35,10 @@ Kapchy es una modificación de Kapchiy que proviene del quechua que según glosb
 
 Fuente: https://es.glosbe.com/qu/es/kapchiy
 
-**## Lista de normas de funcionamiento:**
+***
+
+
+## Lista de normas de funcionamiento:
 
 1. Estar al pendiente del grupo de whatsapp para saber y plantear horarios de reunión o formas de comunicación que se van a manejar durante la semana.
 
