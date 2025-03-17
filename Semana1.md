@@ -18,7 +18,7 @@ https://udistritaleduco-my.sharepoint.com/:b:/g/personal/dfrobayod_udistrital_ed
 ***
 
 ## INTEGRANTES**
-| Apellido        | Nombre          | Correo Universidad distrital   | Usuario GitHub  |
+| APELLIDO        | NOMBRE          | CORREO UNIVERSIDAD DISTRITAL   | USUARIO GITHUB  |
 |-----------------|-----------------|--------------------------------|-----------------|
 | Torres Gil      | Didier Stiveen  | dstorresg@udistrital.edu.co    | DIDIEV          |
 | Valencia Vargas | Julian Esteban  | jevalenciav@udistrital.edu.co  | julianval20     |
