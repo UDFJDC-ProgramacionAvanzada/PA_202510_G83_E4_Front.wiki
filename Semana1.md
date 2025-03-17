@@ -33,7 +33,7 @@ JULIAN ESTEBAN VALENCIA VARGAS
 
 Kapchy Market
 
-Kapchy es una modificación de Kapchiy que proviene del quechua que según glosbe traducido al español significa arte
+Kapchy es una modificación de Kapchiy que proviene del quechua, según glosbe traducido al español significa arte, la cual creemos que va de acuerdo a nuestra aplicación que esta enfocada precisamente a vender el arte fabricado por nuestros artesanos.
 
 Fuente: https://es.glosbe.com/qu/es/kapchiy
 
