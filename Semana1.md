@@ -31,7 +31,7 @@ JULIAN ESTEBAN VALENCIA VARGAS
 
 ## NOMBRE DE LA APLICACIÓN:
 
-Kapchy Market
+**Kapchy Market**
 
 Kapchy es una modificación de Kapchiy que proviene del quechua, según glosbe traducido al español significa arte, la cual creemos que va de acuerdo a nuestra aplicación que esta enfocada precisamente a vender el arte fabricado por nuestros artesanos.
 
