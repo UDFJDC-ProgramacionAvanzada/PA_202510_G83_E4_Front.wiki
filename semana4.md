@@ -88,4 +88,61 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 | Testeable     | Se puede verificar que un producto se guarde correctamente, que aparezca en la lista y que se pueda eliminar o mover. |
 
 ---
+### 🧾 Revisa: [Dominic Felipe Robayo Devia]
+
+---
+
+### Historia de usuario: Visualización de detalles del producto  
+**Como cliente, quiero ver los detalles de un producto, incluyendo imágenes y descripciones, para conocer sus características antes de comprarlo.**
+
+| Criterio      | Revisión                                                                                                                                 |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | Se puede desarrollar por separado, no depende de otras funcionalidades como el carrito o el pago.                                       |
+| Negociable    | Se puede definir si la vista incluye solo texto e imágenes o también reseñas, calificaciones, etc.                                      |
+| Valiosa       | Es valiosa porque permite al cliente tomar decisiones de compra informadas.                                                             |
+| Estimable     | Es estimable, ya que implica una vista con algunos componentes visuales y conexión a los datos del producto.                           |
+| Pequeña       | Puede implementarse en un solo sprint si se delimita bien el contenido mostrado.                                                        |
+| Testeable     | Es fácil de probar validando que los datos correctos se muestren según el producto seleccionado.                                        |
+
+---
+
+### Historia de usuario: Gestión de pedidos  
+**Como emprendedor, quiero ver y gestionar los pedidos recibidos en la plataforma para organizar mis entregas de manera eficiente.**
+
+| Criterio      | Revisión                                                                                                                                   |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | Aunque puede tener relación con otras historias (como la de registro o pago), puede desarrollarse de forma autónoma.                      |
+| Negociable    | Es negociable si se permite solo ver pedidos o también actualizarlos (estado: enviado, cancelado, entregado).                             |
+| Valiosa       | Es muy valiosa porque permite a los emprendedores dar seguimiento a sus ventas.                                                           |
+| Estimable     | Se puede estimar ya que implica listar pedidos, filtrar y actualizar estados.                                                             |
+| Pequeña       | Es lo suficientemente acotada como para dividirse si es necesario (ver pedidos vs. modificar estados).                                    |
+| Testeable     | Es testeable revisando que los pedidos se muestren correctamente y que las acciones sobre ellos se reflejen en el sistema.                |
+
+---
+
+### Historia de usuario: Filtrado y ordenamiento de productos  
+**Como comprador, quiero filtrar y ordenar productos para encontrar lo que necesito más rápido.**
+
+| Criterio      | Revisión                                                                                                                             |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | Se puede desarrollar sin depender de la publicación o detalles del producto, aunque usa su información.                              |
+| Negociable    | Es negociable qué criterios de filtro estarán disponibles (precio, categoría, calificación, etc.).                                   |
+| Valiosa       | Mejora la experiencia de usuario al facilitar la navegación y búsqueda de productos.                                                 |
+| Estimable     | Es estimable al definir claramente los filtros y el ordenamiento disponibles.                                                        |
+| Pequeña       | Puede implementarse paso a paso (por ejemplo, comenzar solo con filtro por categoría).                                               |
+| Testeable     | Es testeable probando distintas combinaciones de filtros y asegurando que el resultado sea coherente.                                |
+
+---
+
+### Historia de usuario: Calificación de productos  
+**Como comprador, quiero calificar productos para ayudar a otros compradores.**
+
+| Criterio      | Revisión                                                                                                                               |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | Puede desarrollarse por separado, siempre y cuando haya una forma de identificar productos comprados.                                 |
+| Negociable    | Se puede negociar si solo se permiten estrellas, comentarios, o ambos.                                                                 |
+| Valiosa       | Es útil para otros compradores y retroalimentación a los vendedores.                                                                  |
+| Estimable     | Es estimable, ya que se puede definir claramente cómo y dónde se almacena la calificación.                                            |
+| Pequeña       | Puede limitarse a un sistema de puntuación simple en un primer sprint.                                                                |
+| Testeable     | Se puede probar que la calificación se guarda correctamente y se visualiza después.                                                   |
 
