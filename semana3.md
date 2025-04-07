@@ -69,9 +69,11 @@
 - El sistema debe permitir calificar con estrellas (1 a 5) y comentarios.
 - Las calificaciones deben mostrarse públicamente en la página del producto.
 - Se debe calcular y mostrar el promedio de calificaciones.
-**Detalla:** [Dominic Felipe Robayo Devia]
+
 
 ---
+**Detalla:** [Dominic Felipe Robayo Devia]
+
 
 ### HU11 - Guardado de carrito de compras
 
