@@ -146,3 +146,16 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 | Pequeña       | Puede limitarse a un sistema de puntuación simple en un primer sprint.                                                                |
 | Testeable     | Se puede probar que la calificación se guarda correctamente y se visualiza después.                                                   |
 
+---
+
+### Historia de usuario: Registro de usuario  
+**Como usuario, quiero registrarme en la plataforma para poder comprar productos.**
+
+| Criterio      | Revisión                                                                                                                                       |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| Independiente | La historia puede implementarse sin depender de otras funcionalidades como búsqueda o pago.                                                   |
+| Negociable    | Se puede negociar si el registro será con correo, redes sociales, o ambos. También si es necesario confirmar el correo.                       |
+| Valiosa       | Es esencial porque permite a los usuarios acceder a funcionalidades clave como comprar o calificar productos.                                 |
+| Estimable     | Es estimable, ya que implica formularios, validaciones y almacenamiento en la base de datos.                                                  |
+| Pequeña       | Puede desarrollarse en un sprint si se limita a los datos básicos (nombre, correo, contraseña).                                               |
+| Testeable     | Se puede verificar si el registro funciona correctamente, si valida los datos y si los guarda correctamente en la base de datos.              |
