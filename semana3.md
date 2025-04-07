@@ -1,4 +1,82 @@
 # Detallar de historias de usuario  
+
+**Detalla:** [Didier Stiveen Torres Gil]
+
+---
+
+### HU01 - Búsqueda de productos
+
+| **Elemento** | **Descripción** |
+|--------------|-----------------|
+| Búsqueda de productos | Como comprador, quiero buscar productos por nombre o categoría para encontrarlos fácilmente. |
+
+**Criterios de aceptación**
+
+- El sistema debe permitir ingresar texto en una barra de búsqueda.
+- Los resultados deben coincidir con el nombre, categoría o descripción.
+- Debe mostrar resultados relevantes de forma rápida.
+- El buscador debe estar disponible en todas las páginas principales.
+
+---
+
+### HU02 - Filtros de búsqueda
+
+| **Elemento** | **Descripción** |
+|--------------|-----------------|
+| Filtros de búsqueda | Como comprador, quiero aplicar filtros a los resultados de búsqueda para encontrar productos que se ajusten a mis necesidades. |
+
+**Criterios de aceptación**
+
+- Deben incluirse filtros como precio, categoría, calificación y disponibilidad.
+- El usuario debe poder aplicar varios filtros a la vez.
+- Los resultados deben actualizarse automáticamente.
+- Debe existir una opción para limpiar los filtros aplicados.
+
+---
+
+### HU03 - Vista detallada de productos
+
+| **Elemento** | **Descripción** |
+|--------------|-----------------|
+| Vista detallada de productos | Como comprador, quiero ver la información detallada de un producto para tomar una decisión de compra informada. |
+
+**Criterios de aceptación**
+
+- La página debe mostrar imágenes, descripción, precio, disponibilidad y valoraciones.
+- Debe incluir información del vendedor y opciones de envío.
+- El usuario debe poder agregar el producto al carrito desde esta vista.
+- Debe ser accesible desde los resultados de búsqueda o la lista de productos.
+
+---
+
+### HU04 - Registro de vendedores
+
+| **Elemento** | **Descripción** |
+|--------------|-----------------|
+| Registro de vendedores | Como usuario, quiero registrarme como vendedor para poder publicar mis productos. |
+
+**Criterios de aceptación**
+
+- El formulario de registro debe solicitar información básica y datos del negocio.
+- El sistema debe validar que el correo no esté registrado previamente.
+- Se debe enviar una confirmación por correo electrónico.
+- El vendedor debe poder completar su perfil después del registro.
+
+---
+
+### HU05 - Publicación de productos
+
+| **Elemento** | **Descripción** |
+|--------------|-----------------|
+| Publicación de productos | Como vendedor, quiero publicar productos con sus detalles para que los compradores puedan verlos y comprarlos. |
+
+**Criterios de aceptación**
+
+- El sistema debe permitir cargar nombre, imágenes, precio, stock y categoría.
+- El vendedor debe poder editar o eliminar productos publicados.
+- El producto debe mostrarse en el catálogo tras su publicación.
+- Se debe validar que todos los campos requeridos estén completos antes de publicar.
+---
 **Detalla:** [Julian Esteban Valencia Vargas]
 
 
