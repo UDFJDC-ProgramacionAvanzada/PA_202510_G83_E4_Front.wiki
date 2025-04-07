@@ -1,6 +1,6 @@
 
 # Revisión de historias de usuario  
-**Autor:** [Julian Esteban Valencia Vargas]
+**Revisa:** [Julian Esteban Valencia Vargas]
 
 ---
 
