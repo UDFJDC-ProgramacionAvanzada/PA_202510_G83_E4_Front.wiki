@@ -88,7 +88,7 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 | Testeable     | Se puede verificar que un producto se guarde correctamente, que aparezca en la lista y que se pueda eliminar o mover. |
 
 ---
-### 🧾 Revisa: [Dominic Felipe Robayo Devia]
+ **Revisa:** [Dominic Felipe Robayo Devia]
 
 ---
 
