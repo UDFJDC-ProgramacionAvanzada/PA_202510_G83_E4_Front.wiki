@@ -1,3 +1,7 @@
+# Detallar de historias de usuario  
+**Detalla:** [Julian Esteban Valencia Vargas]
+
+
 ## HU06 - Registro de usuario
 
 | Elemento              | Descripción                                                                 |
