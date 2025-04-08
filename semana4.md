@@ -185,4 +185,38 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 |Estimable     |Es una historia clara que puede estimarse con base en los elementos de la interfaz, lógica de filtrado y estructura de datos.|
 |Pequeña       |Es suficientemente concreta y puede desarrollarse en una sola iteración, aunque se podría dividir en tareas si se requiere (como interfaz y lógica de búsqueda).|
 |Testeable     |Puede ser fácilmente validada probando que los resultados se ajusten a las categorías seleccionadas.|
+---
+### Historia de usuario: Guardado de carrito de compras
+
+| Criterio     | Revisión |
+|--------------|----------|
+|Independiente |Es una historia que puede implementarse por separado del proceso de compra, aunque se relaciona con el módulo del carrito.|
+|Negociable    |Es negociable en cuanto a cómo se guarda la información (por ejemplo, en el navegador, en la base de datos, o asociado a la cuenta del usuario).|
+|Valiosa       |Es valiosa para los usuarios, ya que mejora la experiencia de compra al no perder los productos seleccionados si necesitan salir de la sesión.|
+|Estimable     |El equipo puede estimar su esfuerzo técnico con base en cómo se maneja la sesión y el almacenamiento persistente.|
+|Pequeña       |Es una funcionalidad específica, aunque podría dividirse en tareas técnicas más pequeñas (guardar, recuperar, actualizar el carrito).|
+|Testeable     |Es testeable al verificar que los productos siguen en el carrito después de cerrar sesión y volver a iniciarla.|
+---
+### Historia de usuario: Historial de compras
+
+| Criterio     | Revisión |
+|--------------|----------|
+|Independiente |La funcionalidad puede desarrollarse de forma autónoma, sin depender directamente de otras historias como la compra en sí (asumiendo que ya existen datos de pedidos).|
+|Negociable    |Puede negociarse el nivel de detalle del historial (fechas, productos, estados de entrega, etc.) según prioridades y tiempo de desarrollo.|
+|Valiosa       |Es valiosa para el comprador, ya que permite hacer seguimiento, verificar entregas y repetir compras si lo desea.|
+|Estimable     |Es estimable técnicamente si se conoce el modelo de datos de las compras y cómo se almacenan.|
+|Pequeña       |Puede ser dividida si se necesita (por ejemplo, interfaz primero y luego detalles de cada pedido), pero en su forma actual es abordable en una iteración.|
+|Testeable     |Es testeable verificando que el historial muestre correctamente las compras realizadas por el usuario autenticado.|
+---
+### Historia de usuario: Programación de entregas
+
+| Criterio     | Revisión |
+|--------------|----------|
+|Independiente |Puede desarrollarse como una funcionalidad aparte del proceso de pago, aunque requiere integración con la lógica de pedidos.|
+|Negociable    |Es negociable en cuanto al nivel de personalización (solo fecha, franjas horarias, condiciones de disponibilidad, etc.).|
+|Valiosa       |Aporta un valor significativo al usuario al ofrecer flexibilidad y mejorar la experiencia de entrega.|
+|Estimable     |Puede estimarse si se conocen los sistemas de entrega y las restricciones logísticas.|
+|Pequeña       |Puede dividirse si es necesario (selección de fecha, validación de disponibilidad, confirmación), pero es clara y acotada.|
+|Testeable     |Es testeable al validar que el usuario puede seleccionar una fecha/hora válida y que esta información se refleje en el pedido.|
+
 
