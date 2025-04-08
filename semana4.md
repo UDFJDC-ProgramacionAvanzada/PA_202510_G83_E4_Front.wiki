@@ -159,3 +159,17 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 | Estimable     | Es estimable, ya que implica formularios, validaciones y almacenamiento en la base de datos.                                                  |
 | Pequeña       | Puede desarrollarse en un sprint si se limita a los datos básicos (nombre, correo, contraseña).                                               |
 | Testeable     | Se puede verificar si el registro funciona correctamente, si valida los datos y si los guarda correctamente en la base de datos.              |
+
+---
+**Revisa: ** [Didier Stiveen Torres Gil]
+---
+###Historia de usuario: Chat entre comppradores y vendedores
+
+| Criterio     | Revisión |
+|--------------|----------|
+|Independiente |La historia es independiente ya que no depende directamente de otras funcionalidades para ser desarrollada. Puede implementarse como un módulo separado.|
+|Negociable    |El alcance puede ser negociable; por ejemplo, se puede empezar con mensajes de texto simples y luego agregar funciones como archivos adjuntos o notificaciones.|
+|Valiosa       |Es valiosa para los usuarios porque mejora la comunicación y puede influir en la decisión de compra. También beneficia a los vendedores al facilitar el contacto con sus potenciales clientes.|
+|Estimable     |Puede ser estimada por el equipo técnico con base en su complejidad, especialmente si se define qué funcionalidades mínimas tendrá el chat.|
+|Pequeña       |La historia puede ser dividida si es necesario (por ejemplo, envío de mensajes primero, luego visualización, etc.), pero en su forma actual es suficientemente pequeña para una iteración.|
+|Testeable     |Es testeable porque se puede comprobar si el usuario puede enviar y recibir mensajes, y si estos llegan correctamente al vendedor.|
