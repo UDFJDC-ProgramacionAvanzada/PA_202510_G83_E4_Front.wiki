@@ -174,3 +174,15 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 |Estimable     |Puede ser estimada por el equipo técnico con base en su complejidad, especialmente si se define qué funcionalidades mínimas tendrá el chat.|
 |Pequeña       |La historia puede ser dividida si es necesario (por ejemplo, envío de mensajes primero, luego visualización, etc.), pero en su forma actual es suficientemente pequeña para una iteración.|
 |Testeable     |Es testeable porque se puede comprobar si el usuario puede enviar y recibir mensajes, y si estos llegan correctamente al vendedor.|
+---
+### Historia de usuario: Búsqueda de productos
+
+| Criterio     | Revisión |
+|--------------|----------|
+|Independiente |Es una historia que puede desarrollarse de forma separada, sin depender de otras funcionalidades como el carrito o el pago.|
+|Negociable    |El alcance puede ser negociado: se puede comenzar solo con categorías generales y luego añadir subcategorías, filtros adicionales, etc.|
+|Valiosa       |Aporta valor al usuario final al facilitar la exploración del catálogo y mejorar la experiencia de compra.|
+|Estimable     |Es una historia clara que puede estimarse con base en los elementos de la interfaz, lógica de filtrado y estructura de datos.|
+|Pequeña       |Es suficientemente concreta y puede desarrollarse en una sola iteración, aunque se podría dividir en tareas si se requiere (como interfaz y lógica de búsqueda).|
+|Testeable     |Puede ser fácilmente validada probando que los resultados se ajusten a las categorías seleccionadas.|
+
