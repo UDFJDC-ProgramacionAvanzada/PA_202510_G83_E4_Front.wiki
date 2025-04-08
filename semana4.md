@@ -165,6 +165,7 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 
 ---
 ### Historia de usuario: Chat entre comppradores y vendedores
+Como usuario, quiero enviar mensajes a los vendedores para resolver dudas.
 
 | Criterio     | Revisión |
 |--------------|----------|
@@ -176,6 +177,7 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 |Testeable     |Es testeable porque se puede comprobar si el usuario puede enviar y recibir mensajes, y si estos llegan correctamente al vendedor.|
 ---
 ### Historia de usuario: Búsqueda de productos
+Como comprador, quiero buscar productos por categoría para encontrar lo que necesito.
 
 | Criterio     | Revisión |
 |--------------|----------|
@@ -187,6 +189,7 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 |Testeable     |Puede ser fácilmente validada probando que los resultados se ajusten a las categorías seleccionadas.|
 ---
 ### Historia de usuario: Guardado de carrito de compras
+Como comprador, quiero que los productos que agregué al carrito se guarden aunque cierre sesión, para continuar mi compra más tarde.
 
 | Criterio     | Revisión |
 |--------------|----------|
@@ -198,6 +201,7 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 |Testeable     |Es testeable al verificar que los productos siguen en el carrito después de cerrar sesión y volver a iniciarla.|
 ---
 ### Historia de usuario: Historial de compras
+Como comprador, quiero acceder a un historial de compras para revisar mis pedidos anteriores.
 
 | Criterio     | Revisión |
 |--------------|----------|
@@ -209,6 +213,7 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 |Testeable     |Es testeable verificando que el historial muestre correctamente las compras realizadas por el usuario autenticado.|
 ---
 ### Historia de usuario: Programación de entregas
+Como comprador, quiero programar la fecha y hora de entrega de mi pedido para recibirlo en un momento conveniente.
 
 | Criterio     | Revisión |
 |--------------|----------|
