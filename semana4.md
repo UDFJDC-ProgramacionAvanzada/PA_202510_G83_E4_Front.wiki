@@ -161,9 +161,10 @@ Como comprador, quiero agregar productos a una lista de deseos para guardarlos y
 | Testeable     | Se puede verificar si el registro funciona correctamente, si valida los datos y si los guarda correctamente en la base de datos.              |
 
 ---
-**Revisa: ** [Didier Stiveen Torres Gil]
+**Revisa:** [Didier Stiveen Torres Gil]
+
 ---
-###Historia de usuario: Chat entre comppradores y vendedores
+### Historia de usuario: Chat entre comppradores y vendedores
 
 | Criterio     | Revisión |
 |--------------|----------|
