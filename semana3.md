@@ -152,91 +152,87 @@
 ---
 **Detalla:** [Dominic Felipe Robayo Devia]
 
+---
 
-### HU11 - Guardado de carrito de compras
+### HU11 - Carrito persistente
 
-| **Elemento** | **Descripción** |
-|--------------|-----------------|
-| Guardado de carrito de compras | Como comprador, quiero que los productos que agregué al carrito se guarden aunque cierre sesión, para continuar mi compra más tarde. |
+| **Elemento**             | **Descripción**                                                                                         |
+|-------------------------|----------------------------------------------------------------------------------------------------------|
+| Carrito persistente      | Como comprador, quiero que los productos añadidos al carrito se conserven aunque recargue la página, para no perder mi selección. |
 
 **Criterios de aceptación**
-
-- Los productos agregados deben mantenerse en el carrito después de cerrar sesión.
-- El sistema debe permitir visualizar y modificar el carrito al volver a iniciar sesión.
-- El carrito debe actualizarse correctamente al agregar o eliminar productos.
-- Debe respetarse la disponibilidad del producto al momento de la compra.
+- El carrito debe guardar los productos en `localStorage`.
+- El contenido debe mantenerse visible incluso tras recargar la página.
+- Debe poder modificar la cantidad o eliminar productos.
+- Al volver al sitio, el carrito debe cargarse con los datos previos.
 
 ---
 
-### HU12 - Valoración de vendedores
+### HU12 - Valoración de productores
 
-| **Elemento** | **Descripción** |
-|--------------|-----------------|
-| Valoración de vendedores | Como comprador, quiero valorar a los vendedores según mi experiencia para ayudar a otros usuarios. |
+| **Elemento**               | **Descripción**                                                                                         |
+|---------------------------|----------------------------------------------------------------------------------------------------------|
+| Valoración de productores | Como comprador, quiero calificar y dejar comentarios en los perfiles de los productores para compartir mi experiencia. |
 
 **Criterios de aceptación**
-
-- El sistema debe permitir al usuario calificar al vendedor con una puntuación.
-- Se debe poder dejar comentarios opcionales.
-- La valoración debe visualizarse públicamente en el perfil del vendedor.
-- Solo compradores que hayan completado una compra pueden valorar.
+- Se debe permitir seleccionar entre 1 y 5 estrellas.
+- El sistema debe permitir escribir un comentario.
+- La calificación debe guardarse en `localStorage`.
+- La UI debe reflejar visualmente la calificación elegida.
 
 ---
 
-### HU13 - Historial de compras
+### HU13 - Página de presentación institucional
 
-| **Elemento** | **Descripción** |
-|--------------|-----------------|
-| Historial de compras | Como comprador, quiero acceder a un historial de compras para revisar mis pedidos anteriores. |
+| **Elemento**                   | **Descripción**                                                                                         |
+|-------------------------------|----------------------------------------------------------------------------------------------------------|
+| Página “¿Quiénes somos?”      | Como visitante, quiero conocer la misión, visión y valores de Kapchy Market para comprender su propósito. |
 
 **Criterios de aceptación**
-
-- El usuario debe poder ver una lista con detalles de compras anteriores.
-- Se debe mostrar el estado de cada pedido.
-- Debe incluir fecha, productos, monto total y número de pedido.
-- Debe existir una opción para filtrar por fecha o producto.
+- La página debe incluir una imagen, título, misión, visión y valores.
+- Debe integrarse al `Navbar` bajo el enlace "¿Quiénes somos?".
+- El contenido debe adaptarse al idioma del navegador.
+- Debe respetar la estética del resto del sitio.
 
 ---
 
-### HU14 - Notificaciones de envío
+### HU14 - Navegación entre páginas
 
-| **Elemento** | **Descripción** |
-|--------------|-----------------|
-| Notificaciones de envío | Como comprador, quiero recibir notificaciones sobre el estado de mi envío para estar informado en tiempo real. |
+| **Elemento**               | **Descripción**                                                                                         |
+|---------------------------|----------------------------------------------------------------------------------------------------------|
+| Navegación en la plataforma | Como usuario, quiero acceder fácilmente a las secciones del sitio desde la barra de navegación.          |
 
 **Criterios de aceptación**
-
-- El sistema debe notificar cambios en el estado del pedido.
-- Las notificaciones deben enviarse por correo o mostrarse en la app/web.
-- El usuario debe poder activar o desactivar notificaciones.
-- Las notificaciones deben indicar claramente el nuevo estado.
+- El `Navbar` debe estar presente en todas las páginas.
+- Debe tener enlaces a Tienda, Productores, Registro, Login, Carrito y ¿Quiénes somos?
+- Al hacer clic, se debe redirigir correctamente a la ruta correspondiente.
+- Los enlaces deben estar internacionalizados.
 
 ---
 
-### HU15 - Programación de entregas
+### HU15 - Visualización de productores
 
-| **Elemento** | **Descripción** |
-|--------------|-----------------|
-| Programación de entregas | Como comprador, quiero programar la fecha y hora de entrega de mi pedido para recibirlo en un momento conveniente. |
+| **Elemento**                 | **Descripción**                                                                                         |
+|-----------------------------|----------------------------------------------------------------------------------------------------------|
+| Galería de productores       | Como usuario, quiero ver una galería de productores con su foto, nombre y ubicación para conocer quiénes ofrecen los productos. |
 
 **Criterios de aceptación**
-
-- El sistema debe mostrar opciones de fecha y hora disponibles.
-- La selección debe ser validada antes de confirmar el pedido.
-- El usuario debe poder modificar la programación antes del envío.
-- Debe enviarse confirmación con los detalles de entrega.
+- Debe mostrarse una tarjeta por productor con su foto, nombre y ubicación.
+- La tarjeta debe tener un botón para calificar al productor.
+- Debe incluir una barra de búsqueda para filtrar por nombre o ubicación.
+- Cada tarjeta debe tener enlace a su detalle.
 
 ---
 
-### HU16 - Lista de deseos
+### HU16 - Internacionalización del sitio
 
-| **Elemento** | **Descripción** |
-|--------------|-----------------|
-| Lista de deseos | Como comprador, quiero agregar productos a una lista de deseos para guardarlos y comprarlos más adelante. |
+| **Elemento**             | **Descripción**                                                                                         |
+|-------------------------|----------------------------------------------------------------------------------------------------------|
+| Soporte multilenguaje    | Como usuario, quiero que el sitio muestre la información en mi idioma según la configuración del navegador. |
 
 **Criterios de aceptación**
+- Todos los textos deben usar `<FormattedMessage />`.
+- El idioma debe seleccionarse automáticamente usando `navigator.language`.
+- Debe haber archivos `es.json` y `en.json` para los textos.
+- El idioma debe cambiar dinámicamente en toda la UI.
 
-- El usuario debe poder añadir productos desde cualquier página del producto.
-- La lista debe ser accesible desde el perfil del usuario.
-- Debe permitir eliminar o mover productos al carrito.
-- La lista debe mantenerse guardada incluso si el usuario cierra sesión.
