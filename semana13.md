@@ -3,7 +3,7 @@
 
 ***
 ## Modelado Personal _Dominic Robayo_
-
+![Modelo conceptual](https://github.com/DominicRobayod/PA_202510_G83_E4_Front/blob/main/src/Images/Modelo%20Conceptual.png?raw=true)
 
 ***
 ## Modelado Personal _Didier Torres_
